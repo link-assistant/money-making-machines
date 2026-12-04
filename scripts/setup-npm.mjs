@@ -3,7 +3,7 @@
 /**
  * Update npm for OIDC trusted publishing
  * npm trusted publishing requires npm >= 11.5.1
- * Node.js 20.x ships with npm 10.x, so we need to update
+ * The runner's bundled npm may be older, so update before publishing
  *
  * Uses link-foundation libraries:
  * - use-m: Dynamic package loading without package.json dependencies

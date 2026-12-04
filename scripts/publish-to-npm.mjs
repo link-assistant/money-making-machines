@@ -31,8 +31,8 @@ import {
   parseJsRootConfig,
 } from './js-paths.mjs';
 
-// TODO: Update this to match your package name in package.json
-const PACKAGE_NAME = 'my-package';
+// Keep this in sync with the package name in package.json
+const PACKAGE_NAME = '@link-assistant/money-making-machines';
 
 // Load use-m dynamically
 const { use } = eval(

@@ -25,8 +25,8 @@ import {
 } from 'fs';
 import { join } from 'path';
 
-// TODO: Update this to match your package name in package.json
-const PACKAGE_NAME = 'my-package';
+// Keep this in sync with the package name in package.json
+const PACKAGE_NAME = '@link-assistant/money-making-machines';
 const CHANGESET_DIR = '.changeset';
 
 // Version bump type priority (higher number = higher priority)
