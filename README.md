@@ -141,6 +141,12 @@ This design decouples PR validation from the need to pull changes from the defau
 
 ## Configuration
 
+### npm Package
+
+This repository publishes as `@link-assistant/money-making-machines`. See
+[Publishing to npm](docs/PUBLISHING.md) for initial npm scope permissions,
+trusted publisher configuration, and release validation.
+
 ### Updating Package Name
 
 After creating a repository from this template, update the package name in:

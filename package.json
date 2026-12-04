@@ -1,5 +1,5 @@
 {
-  "name": "my-package",
+  "name": "@link-assistant/money-making-machines",
   "version": "0.6.0",
   "description": "A JavaScript/TypeScript package template for AI-driven development",
   "type": "module",
@@ -23,7 +23,8 @@
     "changeset": "changeset",
     "changeset:version": "node scripts/changeset-version.mjs",
     "changeset:publish": "changeset publish",
-    "changeset:status": "changeset status --since=origin/main"
+    "changeset:status": "changeset status --since=origin/main",
+    "test:release": "node --test experiments/test-package-release.mjs"
   },
   "keywords": [
     "template",
@@ -35,7 +36,7 @@
   "license": "Unlicense",
   "repository": {
     "type": "git",
-    "url": "https://github.com/link-foundation/js-ai-driven-development-pipeline-template"
+    "url": "git+https://github.com/link-assistant/money-making-machines.git"
   },
   "engines": {
     "node": ">=20.0.0"
@@ -61,5 +62,8 @@
       "prettier --write",
       "prettier --check"
     ]
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
