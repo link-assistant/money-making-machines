@@ -1,6 +1,6 @@
 {
   "name": "@link-assistant/money-making-machines",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "A JavaScript/TypeScript package template for AI-driven development",
   "type": "module",
   "main": "src/index.js",

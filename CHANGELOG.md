@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.1
+
+### Patch Changes
+
+- d3393e5: Rename the npm package to @link-assistant/money-making-machines, use the repository's release metadata, and publish the scoped package publicly through the release workflow.
+
 ## 0.6.0
 
 ### Minor Changes
